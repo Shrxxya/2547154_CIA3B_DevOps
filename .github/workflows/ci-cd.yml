@@ -1,5 +1,5 @@
 
-name: PawCare CI-CD Pipeline
+name: Innocent Souls CI-CD Pipeline
 
 on:
   push:
